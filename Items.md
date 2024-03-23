@@ -7,7 +7,7 @@ If an item that does not become a block is dropped, it becomes an [entity](https
 
 A submerged object ascends towards the water’s edge. When the surface current is in motion, the object is propelled along with it.
 
-Hoppers draw in any items that are placed above them.
+[Hoppers](https://minecraft.wiki/w/Hopper) draw in any items that are placed above them.
 
 ### Stacking
 Items can either stack up to 64 or 16, or not stack at all:
