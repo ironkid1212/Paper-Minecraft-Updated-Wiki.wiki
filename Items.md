@@ -11,3 +11,7 @@ Hoppers draw in any items that are placed above them.
 
 ### Stacking
 Items can either stack up to 64 or 16, or not stack at all:
+* Most items will stack to 64. This includes all [blocks](https://minecraft.wiki/w/Block), and most items.
+* Some other items, such as [snowballs](https://minecraft.wiki/w/Snowball), empty [buckets](https://minecraft.wiki/w/Bucket), [eggs](https://minecraft.wiki/w/Egg), [signs](https://minecraft.wiki/w/Sign) and [ender pearls](https://minecraft.wiki/w/Ender_pearl), can stack up to a maximum of 16.
+* Some items do not stack at all, notably anything with a [durability](https://minecraft.wiki/w/Durability) ([weapons](https://minecraft.wiki/w/Weapon), [armor](https://minecraft.wiki/w/Armor), and [tools](https://minecraft.wiki/w/Tool)), and filled [buckets](https://minecraft.wiki/w/Bucket).
+* All items can technically be forced to stack up to 127 using [commands](https://minecraft.wiki/w/Commands), though not seen at all in-game.
