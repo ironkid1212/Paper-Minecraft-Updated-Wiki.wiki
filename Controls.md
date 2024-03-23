@@ -30,6 +30,6 @@ P - Pause game
 
 T - Talk/Commands
 
-H - Use Telescope`
+H - Use Telescope
 
-X - Quit Game`
+X - Quit Game
