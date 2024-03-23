@@ -8,12 +8,4 @@ Some blocks, such as [sea lantern](https://minecraft.wiki/w/Sea_lantern) and [gl
 
 Almost all blocks ignore gravity, except for [sand](https://minecraft.wiki/w/Sand), [gravel](https://minecraft.wiki/w/Gravel), [anvils](https://minecraft.wiki/w/Anvil) of all damage levels, all colors of [concrete powder](https://minecraft.wiki/w/Concrete_powder), [scaffolding](https://minecraft.wiki/w/Scaffolding), [snow](https://minecraft.wiki/w/Snow), [suspicious sand](https://minecraft.wiki/w/Suspicious_sand), and [suspicious gravel](https://minecraft.wiki/w/Suspicious_gravel). These [turn into entities](https://minecraft.wiki/w/Falling_Block) when their support is removed.
 
-When broken, blocks emit [sounds](https://minecraft.wiki/w/Sound) and [particles](https://minecraft.wiki/w/Particle) associated with themselves, except in the following cases:
-
-* When the block is removed by a [piston](https://minecraft.wiki/w/Piston).[[1]](https://minecraft.wiki/w/Block#cite_note-1)
-* If the block is affected by gravity and falls into an invalid space (If the block is gravity based and drops from a torch, for example).[[2]](https://minecraft.wiki/w/Block#cite_note-2)
-* [Anvils](https://minecraft.wiki/w/Anvil) that are destroyed by running out of durability or falling. Only particles are missing.[[3]](https://minecraft.wiki/w/Block#cite_note-3)
-* If the block can be washed away and is washed away by a flowing fluid.[[4]](https://minecraft.wiki/w/Block#cite_note-4)
-* If the block can be replaced by other blocks and is replaced.[[5]](https://minecraft.wiki/w/Block#cite_note-5)
-* If the block is one of a few blocks such as rails or redstone wire, supported by another block and its supporting block is removed.[[6]](https://minecraft.wiki/w/Block#cite_note-6)
-* If the block is [leaves](https://minecraft.wiki/w/Leaves) and decays.[[7]](https://minecraft.wiki/w/Block#cite_note-7)
+When broken, blocks emit [sounds](https://minecraft.wiki/w/Sound) associated with themselves, except in the following cases:
