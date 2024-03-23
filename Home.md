@@ -4,7 +4,7 @@
 Provide a brief introduction to the topic of your wiki page.
 
 ## Table of Contents
-- [Controls](#controls)
+- [Controls](https://github.com/ironkid1212/Paper-Minecraft-Updated-Wiki/wiki/Controls)
 - [Blocks](#blocks)
 - [Items](#items)
 - [Mobs](#mobs)
