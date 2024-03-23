@@ -1,4 +1,4 @@
-Blocks are arranged in a [3-dimensional grid](https://en.wikipedia.org/wiki/Cubic_honeycomb) of 1-cubic-meter cells, although some blocks appear to occupy a partial cell; these include [slabs](https://minecraft.wiki/w/Slab), [snow](https://minecraft.wiki/w/Snow) layers, [ladders](https://minecraft.wiki/w/Ladder), [vines](https://minecraft.wiki/w/Vine), [stairs](https://minecraft.wiki/w/Stairs), [turtle eggs](https://minecraft.wiki/w/Turtle_egg), [sea pickles](https://minecraft.wiki/w/Sea_pickle) and others.
+Blocks are arranged in a [2-dimensional grid](https://en.wikipedia.org/wiki/Tile-based_video_game) of 40 pixel cells, although some blocks appear to occupy a partial cell; these include [slabs](https://minecraft.wiki/w/Slab), [snow](https://minecraft.wiki/w/Snow) layers, [ladders](https://minecraft.wiki/w/Ladder), [vines](https://minecraft.wiki/w/Vine), [stairs](https://minecraft.wiki/w/Stairs), [turtle eggs](https://minecraft.wiki/w/Turtle_egg), [sea pickles](https://minecraft.wiki/w/Sea_pickle) and others.
 
 Together, blocks and [fluids](https://minecraft.wiki/w/Fluids) build up the in-game environment, and most can be harvested and utilized in various fashions. Some blocks, such as [dirt](https://minecraft.wiki/w/Dirt) and [sandstone](https://minecraft.wiki/w/Sandstone), are [opaque](https://minecraft.wiki/w/Opaque) and occupy their entire cubic meter, while other blocks, such as [glass](https://minecraft.wiki/w/Glass) and [flowers](https://minecraft.wiki/w/Flower), are [transparent](https://minecraft.wiki/w/Opacity#Types_of_transparent_blocks) or non-solid. [Explosions](https://minecraft.wiki/w/Explosion) destroy some blocks more easily than they destroy others. Some blocks are completely immune to explosions.
 
@@ -10,24 +10,10 @@ Almost all blocks ignore gravity, except for [sand](https://minecraft.wiki/w/San
 
 When broken, blocks emit [sounds](https://minecraft.wiki/w/Sound) and [particles](https://minecraft.wiki/w/Particle) associated with themselves, except in the following cases:
 
-When the block is removed by a [piston](https://minecraft.wiki/w/Piston).[[1]](https://minecraft.wiki/w/Block#cite_note-1)
-If the block is affected by gravity and falls into an invalid space (If the block is gravity based and drops from a torch, for example).[[2]](https://minecraft.wiki/w/Block#cite_note-2)
-[Anvils](https://minecraft.wiki/w/Anvil) that are destroyed by running out of durability or falling. Only particles are missing.[[3]](https://minecraft.wiki/w/Block#cite_note-3)
-If the block can be washed away and is washed away by a flowing fluid.[[4]](https://minecraft.wiki/w/Block#cite_note-4)
-If the block can be replaced by other blocks and is replaced.[[5]](https://minecraft.wiki/w/Block#cite_note-5)
-If the block is one of a few blocks such as rails or redstone wire, supported by another block and its supporting block is removed.[[6]](https://minecraft.wiki/w/Block#cite_note-6)
-If the block is [leaves](https://minecraft.wiki/w/Leaves) and decays.[[7]](https://minecraft.wiki/w/Block#cite_note-7)
-Block height
-Main article: [Solid block § Height](https://minecraft.wiki/w/Solid_block#Height)
-Most solid blocks are 1 meter high (3.28084... feet or 1250⁄381 feet), but several blocks have non-standard block heights, such as [slabs](https://minecraft.wiki/w/Slab).
-
-A player can automatically step up from a lower to a higher height if the difference is at most 0.6 (3⁄5) of a block or 1.9685... feet (250⁄127 feet).
-
-Textures
-The textures on the faces of blocks are 16×16 pixels. Most blocks are proportionately one cubic meter by default, but their shape can be changed using [models](https://minecraft.wiki/w/Model).
-
-Most blocks have static textures, but these blocks are [animated](https://minecraft.wiki/w/Animated): [water](https://minecraft.wiki/w/Water), [lava](https://minecraft.wiki/w/Lava), [nether portal](https://minecraft.wiki/w/Nether_portal_(block)), [end portal](https://minecraft.wiki/w/End_portal_(block)), [end gateway](https://minecraft.wiki/w/End_gateway_(block)), [prismarine](https://minecraft.wiki/w/Prismarine) (slab; stairs; wall), [sea lantern](https://minecraft.wiki/w/Sea_lantern), [magma block](https://minecraft.wiki/w/Magma_block), [seagrass](https://minecraft.wiki/w/Seagrass), [kelp](https://minecraft.wiki/w/Kelp), [fire](https://minecraft.wiki/w/Fire), [lantern](https://minecraft.wiki/w/Lantern), lit [campfire](https://minecraft.wiki/w/Campfire) and their soul variants, lit [blast furnace](https://minecraft.wiki/w/Blast_furnace), [heat block](https://minecraft.wiki/w/Heat_block)‌[[BE](https://minecraft.wiki/w/Bedrock_Edition) & [edu](https://minecraft.wiki/w/Minecraft_Education) only], [stems](https://minecraft.wiki/w/Log), [hyphae](https://minecraft.wiki/w/Hyphae), lit [smoker](https://minecraft.wiki/w/Smoker), [stonecutter](https://minecraft.wiki/w/Stonecutter), [sculk](https://minecraft.wiki/w/Sculk), [sculk shrieker](https://minecraft.wiki/w/Sculk_shrieker), [sculk sensor](https://minecraft.wiki/w/Sculk_sensor), [calibrated sculk sensor](https://minecraft.wiki/w/Calibrated_sculk_sensor), [sculk vein](https://minecraft.wiki/w/Sculk_vein), and [command block](https://minecraft.wiki/w/Command_block).
-
-Using [resource packs](https://minecraft.wiki/w/Resource_pack), the player can change the textures and resolution of blocks, including whether their texture is animated. They can also change the shapes of blocks using [models](https://minecraft.wiki/w/Model) and the size of blocks to any size with equal width and height, though sizes that are a power of two tend to work better
-
-Players can change their textures by changing their files ingame
+* When the block is removed by a [piston](https://minecraft.wiki/w/Piston).[[1]](https://minecraft.wiki/w/Block#cite_note-1)
+* If the block is affected by gravity and falls into an invalid space (If the block is gravity based and drops from a torch, for example).[[2]](https://minecraft.wiki/w/Block#cite_note-2)
+* [Anvils](https://minecraft.wiki/w/Anvil) that are destroyed by running out of durability or falling. Only particles are missing.[[3]](https://minecraft.wiki/w/Block#cite_note-3)
+* If the block can be washed away and is washed away by a flowing fluid.[[4]](https://minecraft.wiki/w/Block#cite_note-4)
+* If the block can be replaced by other blocks and is replaced.[[5]](https://minecraft.wiki/w/Block#cite_note-5)
+* If the block is one of a few blocks such as rails or redstone wire, supported by another block and its supporting block is removed.[[6]](https://minecraft.wiki/w/Block#cite_note-6)
+* If the block is [leaves](https://minecraft.wiki/w/Leaves) and decays.[[7]](https://minecraft.wiki/w/Block#cite_note-7)
