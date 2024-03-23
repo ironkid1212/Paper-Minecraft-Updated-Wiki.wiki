@@ -6,5 +6,5 @@ Provide a brief introduction to the topic of your wiki page.
 Table of Contents
 - [Controls](Controls)
 - [Blocks](Blocks)
-- [Items](#items)
+- [Items](Items)
 - [Mobs](#mobs)
