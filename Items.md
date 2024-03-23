@@ -9,5 +9,5 @@ A submerged object ascends towards the water’s edge. When the surface current 
 
 Hoppers draw in any items that are placed above them.
 
-# Stacking
+### Stacking
 Items can either stack up to 64 or 16, or not stack at all:
