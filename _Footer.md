@@ -1,1 +1,1 @@
-© Ultablocks Studios and https://minecraft.wiki/
+© 2024 Ultablocks Studios and https://minecraft.wiki/
